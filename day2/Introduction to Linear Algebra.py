@@ -1,5 +1,7 @@
 #vector
 import numpy as np
+
+'''
 house = np.array([1200,3,2])
 
 print("Vectors")
@@ -20,3 +22,13 @@ b=np.array([3,4])
 print("addition:", a + b)
 print("subtraction:", a - b)
 print("multiplication:", np.dot(a, b))
+'''
+
+
+#Matrices
+a=np.array([1,2,3])
+b=np.array([4,5,6])
+
+print("vector a:", a)
+print("vector b:", b)
+

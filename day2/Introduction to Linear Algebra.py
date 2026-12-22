@@ -43,7 +43,7 @@ print("Matrix B:\n", matrix_b)
 
 print("Addition:\n", matrix_a + matrix_b)
 print("Subtraction:\n", matrix_a - matrix_b)
-print("Multiplication:\n", np.dot(matrix_a,matrix_b))
+print("Multiplication:\n", np.dot(matrix_a,matrix_b)) #np.matmul(A, B) = np.dot(A,B)
 print("Transpose of Matrix A:\n", matrix_a.T) #converts the rows of a matrix into columns and the columns into rows
 print("Matrix Shape:", matrix_a.shape)
 

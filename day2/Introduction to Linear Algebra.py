@@ -26,9 +26,44 @@ print("multiplication:", np.dot(a, b))
 
 
 #Matrices
-a=np.array([1,2,3])
-b=np.array([4,5,6])
+matrix_a = np.array([
+    [1, 2],
+    [3, 4]
+])  
 
-print("vector a:", a)
-print("vector b:", b)
+matrix_b = np.array([
+    [5, 6],
+    [7, 8]
+])
+
+print ("Matrix operations")
+
+print("Matrix A:\n", matrix_a)
+print("Matrix B:\n", matrix_b)
+
+print("Addition:\n", matrix_a + matrix_b)
+print("Subtraction:\n", matrix_a - matrix_b)
+print("Multiplication:\n", np.dot(matrix_a,matrix_b))
+print("Transpose of Matrix A:\n", matrix_a.T) #converts the rows of a matrix into columns and the columns into rows
+print("Matrix Shape:", matrix_a.shape)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 

@@ -15,3 +15,5 @@ print("Median (statistics):", median_stat)
 
 mode_stat = statistics.mode([1,2,3,4,5,5])
 print("Mode (statistics):", mode_stat)
+
+#probability

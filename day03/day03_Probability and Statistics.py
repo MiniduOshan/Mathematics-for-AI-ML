@@ -20,10 +20,10 @@ print("Mode (statistics):", mode_stat)
 
 data = [1, 2, 3, 4, 5]
 
-variance = statistics.pvariance(data) # P for population variance
+variance = statistics.pvariance(data) # P for population variance , Without P for sample variance 
 print("Variance :", variance)
 
 #Standard Deviation
 
-std_dev = statistics.pstdev(data) # P for population standard deviation
+std_dev = statistics.pstdev(data) # P for population standard deviation , Without P for sample standard deviation
 print("Standard Deviation :", std_dev)

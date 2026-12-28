@@ -16,4 +16,14 @@ print("Median (statistics):", median_stat)
 mode_stat = statistics.mode([1,2,3,4,5,5])
 print("Mode (statistics):", mode_stat)
 
-#probability
+#Variance
+
+data = [1, 2, 3, 4, 5]
+
+variance = statistics.pvariance(data)
+print("Variance :", variance)
+
+#Standard Deviation
+
+std_dev = statistics.pstdev(data)
+print("Standard Deviation :", std_dev)

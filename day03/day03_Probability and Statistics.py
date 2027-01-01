@@ -27,3 +27,37 @@ print("Variance :", variance)
 
 std_dev = statistics.pstdev(data) # P for population standard deviation , Without P for sample standard deviation
 print("Standard Deviation :", std_dev)
+
+
+#normal Distribution
+
+"""
+
+## **The 68–95–99.7 Rule (Empirical Rule)**
+
+Used for a **normal distribution (bell-shaped curve)**.
+
+| Standard deviations | Data coverage |
+| ------------------- | ------------- |
+| ±1 SD               | 68%           |
+| ±2 SD               | 95%           |
+| ±3 SD               | 99.7%         |
+
+**Example:**
+
+Mean = 50, Standard Deviation = 10.
+
+- **1 SD:** 50 ± 10 = 40–60 (68%)
+- **2 SD:** 50 ± 20 = 30–70 (95%)
+- **3 SD:** 50 ± 30 = 20–80 (99.7%)
+
+**Remember:**
+
+- 68% = Most data is close to the mean.
+- 95% = Almost all data.
+- 99.7% = Nearly all data.
+
+**Key idea:** More standard deviations from the mean = More data covered.
+
+*Note: This rule applies to approximately normal distributions.*
+"""
